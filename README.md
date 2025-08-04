@@ -59,7 +59,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/ml-preprocessing-and-imbalance-handling.git
+   git clone https://github.com/PW-5214/ML-Techniques-for-Data-Preprocessing-and-Class-Imbalance-Handling.git
    cd ml-preprocessing-and-imbalance-handling
    ```
 
@@ -74,10 +74,6 @@ pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn
 
 ## 📌 Author
 
-- ✍️ **Your Name** (Add your actual name or GitHub handle)
+Prathmesh Wavhal
 
 ---
-
-## 📄 License
-
-This repository is licensed under the [MIT License](LICENSE).
